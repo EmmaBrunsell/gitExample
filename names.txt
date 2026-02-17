@@ -1,1 +1,2 @@
 boss,ebrunsell,Brunsell,Emma
+employee,clin399,Lin,Candie
